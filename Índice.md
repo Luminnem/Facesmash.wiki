@@ -1,5 +1,5 @@
-+ Element
-+ State
-+ States Manager
-+ Timer
-+ Fade
++ Elemento
++ Estado
++ Organizador de estados
++ Temporizador
++ Fundido
