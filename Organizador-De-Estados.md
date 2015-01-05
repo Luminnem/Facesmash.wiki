@@ -17,6 +17,7 @@ Y ya está, con eso tenemos todo listo para empezar. Pero la verdad es que un or
 `class Estado(State):`  
 `def __init__(self, statesManager):`  
 `State.__init__(self, statesManager)`
+
 Vale, ahora tan solo tenemos que escribir en el main, fuera del bucle del juego.
 `estado = Estado(statesManager)`
 
