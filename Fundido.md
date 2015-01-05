@@ -1,0 +1,1 @@
+#Esta clase está bajo desarrollo. Tienen que modificarse partes del código para adaptarlas a las necesidades del proyecto por tanto, no es recomendado que la uses a menos que sepas qué estás haciendo, puesto que puede producir graves problemas.
