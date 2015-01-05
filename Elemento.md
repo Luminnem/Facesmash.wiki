@@ -12,4 +12,15 @@ Esta clase está optimizada, bueno realmente no sé si esa será la palabra, par
 + width: Ancho del elemento, usado para la detección de colisiones.
 + height: Ancho del elemento, usado para la detección de colisiones.
 
-`def doRender(self)`
+`def doRender(self, screen)`
+Este método debe ser sobreescrito
++ screen: Tiene que ser una superficie de Pygame valida
+`def doUpdate(self)`
+Este método debe ser sobreescrito
+
+`def update(self)`
+Este método no debe ser sobreescrito, es el usado por el escenario para actualizar el elemento. Si autoUpdate es igual a True, entonces el elemento será actualizado automáticamente por el escenario por el contrario si es igual a False, el usuario deberá encargarse de actualizar el elemento usando para ello el método `doUpdate(self)`.
+
+`def render(self, screen)`
+Al igual que el método anterior, este, no debe ser sobreescrito. Este método se encarga de dibujar el elemento en pantalla. El escenario lo hará automáticamente si autoRender es igual a True. Si por el contrario es igual a False el usuario tendrá que dibujar el elemento por su cuenta usando el método `doRender(self, screen)`
++ screen: Tiene que ser una superficie de Pygame valida.
