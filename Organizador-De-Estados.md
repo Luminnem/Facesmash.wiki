@@ -18,7 +18,7 @@ Y ya está, con eso tenemos todo listo para empezar. Pero la verdad es que un or
 `def __init__(self, statesManager):`  
 `State.__init__(self, statesManager)`
 
-Vale, ahora tan solo tenemos que escribir en el main, fuera del bucle del juego.
+Vale, ahora tan solo tenemos que escribir en el main, fuera del bucle del juego.  
 `estado = Estado(statesManager)`
 
 Es decir tenemos que agregar esa línea después de haber creado el objeto del tipo StatesManager()
